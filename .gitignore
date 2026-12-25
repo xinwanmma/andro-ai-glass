@@ -1,7 +1,2 @@
-# 仅排除编译产物与 IDE 缓存（体积达 700MB，且含 143MB 的 APK，GitHub 单文件上限 100MB，传不上去）
-.gradle/
-.idea/
-.kotlin/
-build/
-app/build/
-*.apk
+# 按项目要求：不忽略任何文件，所有文件均纳入版本管理。
+# 注意：build/、.gradle/、.idea/、.kotlin/ 与 *.apk 等编译产物会一同出现在 Git 变更中。
