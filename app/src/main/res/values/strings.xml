@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AI眼镜南工智创</string>
+    <string name="navigation_accessibility_description">导航时读取百度地图画面上的距离和道路名，并同步到眼镜显示。仅处理百度地图。</string>
+</resources>

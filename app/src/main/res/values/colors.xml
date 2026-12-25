@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#F6F5FA</color>
+    <color name="brand_primary">#6E5AE6</color>
+    <color name="brand_light">#ECE9FF</color>
+    <color name="text_primary">#242332</color>
+    <color name="text_secondary">#777587</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="console_background">#171C28</color>
+    <color name="console_panel">#222939</color>
+    <color name="console_text">#E8EDF6</color>
+    <color name="console_muted">#A2ACC1</color>
+    <color name="console_accent">#A5EDCD</color>
+    <color name="ai_demo_teal">#147D79</color>
+    <color name="console_accent_ink">#172C25</color>
+    <color name="console_ready">#273E37</color>
+    <color name="console_border">#384253</color>
+</resources>

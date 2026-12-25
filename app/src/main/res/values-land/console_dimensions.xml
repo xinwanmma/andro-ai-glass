@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="console_mode_height">40dp</dimen>
+    <dimen name="console_section_gap">4dp</dimen>
+    <dimen name="console_chain_height">40dp</dimen>
+</resources>

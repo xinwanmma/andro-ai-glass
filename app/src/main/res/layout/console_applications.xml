@@ -1,0 +1,41 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/panel_applications"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:visibility="gone">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingBottom="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="应用 / APPLICATION" android:textSize="17sp" android:textStyle="bold" android:textColor="@color/console_text" />
+        <TextView android:id="@+id/application_connection_hint" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="请先开启服务并连接设备。" android:textColor="@color/console_muted" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="package_id" android:textColor="@color/console_text" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <EditText android:id="@+id/application_package_input" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:minHeight="48dp" android:singleLine="true" android:inputType="textNoSuggestions"
+                android:text="com.ifly.g19.textdisplay" android:hint="输入 package_id" android:importantForAutofill="no"
+                android:textColor="@color/console_text" android:textColorHint="@color/console_muted" />
+            <Button android:id="@+id/application_clear_package" android:layout_width="wrap_content" android:layout_height="48dp"
+                android:text="清空" style="@style/ConsoleSecondaryButton" />
+        </LinearLayout>
+        <Button android:id="@+id/application_open" android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="打开" style="@style/ConsolePrimaryButton" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:text="设备动作" android:textColor="@color/console_text" android:textSize="17sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/application_record_start" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:layout_height="48dp" android:text="打开录音" style="@style/ConsoleSecondaryButton" />
+            <Button android:id="@+id/application_record_stop" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:layout_height="48dp" android:text="关闭录音" style="@style/ConsoleSecondaryButton" />
+            <Button android:id="@+id/application_photo" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:layout_height="48dp" android:text="拍照" style="@style/ConsoleSecondaryButton" />
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:text="文案编辑" android:textColor="@color/console_text" android:textSize="17sp" android:textStyle="bold" />
+        <EditText android:id="@+id/application_text_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="140dp" android:layout_marginTop="8dp" android:gravity="top" android:padding="12dp"
+            android:background="@drawable/bg_console_panel" android:inputType="textMultiLine|textCapSentences"
+            android:hint="输入要发送到应用的文案" android:textColor="@color/console_text" android:textColorHint="@color/console_muted" android:importantForAutofill="no" />
+        <Button android:id="@+id/application_send_text" android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginTop="12dp" android:text="发送文案" style="@style/ConsolePrimaryButton" />
+    </LinearLayout>
+</ScrollView>

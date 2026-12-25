@@ -1,0 +1,7 @@
+# 仅排除编译产物与 IDE 缓存（体积达 700MB，且含 143MB 的 APK，GitHub 单文件上限 100MB，传不上去）
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+*.apk

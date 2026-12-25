@@ -1,0 +1,44 @@
+{
+  "sdk": "gpass_nearsome",
+  "version": "1.0.0",
+  "build_date": "2026-11-02",
+  "sdk_source_revision": "66d4043c98149b16879e7bc6aab346dee55198df",
+  "build_tools": {
+    "jdk": 17,
+    "gradle": "8.13",
+    "agp": "8.11.1",
+    "kotlin": "2.2.0",
+    "r8": "8.11.18",
+    "r8_mode": "compatibility (preserves Kotlin consumer metadata)"
+  },
+  "build_config": {
+    "GATT_OVER_BREDR": true,
+    "BREDR_FILTER_NAMES": "AI Glasses"
+  },
+  "obfuscated_sdk_class_count": 119,
+  "obfuscated_implementation_examples": [
+    "com.antgroup.glasses.nearsome.bluetooth.CoreBluetoothCentral",
+    "com.antgroup.glasses.nearsome.nsms.MsgCenter",
+    "com.antgroup.glasses.nearsome.nsms.linkclient.PlusLinkClient",
+    "com.antgroup.glasses.nearsome.nsms.services.DeviceAudioSvc"
+  ],
+  "sha256": {
+    "gpass_nearsome-1.0.0-obfuscated.aar": "d4119eefc5a240638f7e036ddc5b352336f01b71c0bcc5aed9bd6238a7274bae",
+    "ring-ble-release.aar": "1203b21f4c6cebb3cde245cf572328aa2b335d395b8ad0b17c414e5885cd064b",
+    "ring-sdk-release.aar": "86f49cdb4211283efaccb4b83c80e4afb99c05c1ccf3f9cebed7d7ca1f7db509"
+  },
+  "third_party_repairs": [
+    {
+      "artifact": "ring-sdk-release.aar",
+      "relocated_class_count": 34,
+      "change": "Correct class definitions and bytecode references to match the existing archive entry names; no third-party source included.",
+      "original_sha256": "ac44087e3a831b9856edb0ee3d8b212583e85e771fb55b80a7e70b4f74fbcb65"
+    }
+  ],
+  "validation": {
+    "debug_apk": "passed",
+    "release_apk": "passed",
+    "unit_tests": "passed",
+    "hardware_bluetooth_test": "not performed"
+  }
+}
